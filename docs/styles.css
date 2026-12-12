@@ -88,6 +88,9 @@ h3 { font-weight: 650; font-size: 12px; }
 .draft-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .draft p { color: var(--text); margin: 7px 0; font-size: 13px; }
 .draft .review-reason { color: var(--amber); font-size: 11px; margin: 5px 0 0; }
+.review-history { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: #142123; }
+.review-history .trace { margin: 4px 0 0; }
+.review-history .micro { margin-top: 2px; }
 .actions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 11px; }
 .action { background: var(--mint); color: var(--ink); padding: 6px 10px; border: 1px solid transparent; border-radius: 7px; font-size: 12px; font-weight: 650; }
 .action.secondary { background: transparent; color: var(--soft); border-color: var(--border); }
