@@ -1,0 +1,74 @@
+[
+  {
+    "id": "SR-104",
+    "company": "Pine Studio",
+    "subject": "Charged twice on renewal",
+    "body": "Our workspace renewed this morning and the same amount appears twice on our statement. Can you confirm whether this was a duplicate charge and tell us what happens next?",
+    "plan": "Scale",
+    "channel": "Email",
+    "waiting_minutes": 24
+  },
+  {
+    "id": "SR-108",
+    "company": "Fieldwork",
+    "subject": "Workspace exports fail for everyone",
+    "body": "Every member of our workspace sees a 503 on CSV export. All users are blocked and the error is reproducible across different browsers.",
+    "plan": "Scale",
+    "channel": "In-app",
+    "waiting_minutes": 34
+  },
+  {
+    "id": "SR-111",
+    "company": "Northstar",
+    "subject": "Locked out after SSO change",
+    "body": "We rotated our SSO configuration today and the workspace owner is now locked out. How can we recover access without turning off SSO?",
+    "plan": "Scale",
+    "channel": "Email",
+    "waiting_minutes": 82
+  },
+  {
+    "id": "SR-113",
+    "company": "Studio Moss",
+    "subject": "Add five teammate seats",
+    "body": "We need to add five teammate seats before Monday. Where can an admin see the available seats and the estimated price?",
+    "plan": "Team",
+    "channel": "In-app",
+    "waiting_minutes": 21
+  },
+  {
+    "id": "SR-116",
+    "company": "June & Co.",
+    "subject": "Need the last tax invoice",
+    "body": "Finance is closing the month and needs a tax invoice for the last renewal. Where can the billing admin download it?",
+    "plan": "Team",
+    "channel": "Email",
+    "waiting_minutes": 48
+  },
+  {
+    "id": "SR-118",
+    "company": "Orbit Labs",
+    "subject": "Webhook deliveries are delayed",
+    "body": "Webhook deliveries are delayed after the latest integration update. The events arrive eventually. We can share an event ID if useful.",
+    "plan": "Scale",
+    "channel": "In-app",
+    "waiting_minutes": 74
+  },
+  {
+    "id": "SR-121",
+    "company": "Forma",
+    "subject": "Change the workspace owner",
+    "body": "Our workspace owner is on leave. A new teammate needs to take over ownership today. Can support transfer ownership for us?",
+    "plan": "Scale",
+    "channel": "Email",
+    "waiting_minutes": 17
+  },
+  {
+    "id": "SR-124",
+    "company": "Common Ground",
+    "subject": "Can you help with my workspace?",
+    "body": "Something seems different in my workspace today. I am not sure what changed or how to describe it.",
+    "plan": "Team",
+    "channel": "In-app",
+    "waiting_minutes": 59
+  }
+]
