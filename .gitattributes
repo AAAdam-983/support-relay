@@ -1,0 +1,5 @@
+docs/pdfjs/** -text -diff
+*.pdf binary
+*.mjs text eol=lf
+docs/pdfjs/*.mjs -text -diff
+docs/ocr/** -text -diff

@@ -1,0 +1,650 @@
+[
+  {
+    "id": 16897,
+    "px": 14,
+    "term": "识别",
+    "original": "文字识别服务返回失败",
+    "first": "eng",
+    "extracted": "文字 识别 服务 返回 失败",
+    "recovered": true
+  },
+  {
+    "id": 17919,
+    "px": 14,
+    "term": "解析",
+    "original": "远端解析服务拒绝 PDF 和文档请求",
+    "first": "eng",
+    "extracted": "远 端 解析 服务 拒绝 PDF 和 文档 请 求",
+    "recovered": true
+  },
+  {
+    "id": 18442,
+    "px": 14,
+    "term": "图片",
+    "original": "希望支持图片及更多文档格式",
+    "first": "eng",
+    "extracted": "RETHEARES RIEL",
+    "recovered": false
+  },
+  {
+    "id": 18983,
+    "px": 14,
+    "term": "处理",
+    "original": "希望逐文件设置处理流程",
+    "first": "eng",
+    "extracted": "硕 望 逐 文件 设置 处 理 流程",
+    "recovered": true
+  },
+  {
+    "id": 18985,
+    "px": 14,
+    "term": "导入",
+    "original": "希望导入前检查格式与解析能力",
+    "first": "eng",
+    "extracted": "硕 望 导入 前 检查 格式 与 解析 能 力",
+    "recovered": true
+  },
+  {
+    "id": 18986,
+    "px": 14,
+    "term": "知识",
+    "original": "希望统一本地知识处理方式",
+    "first": "eng",
+    "extracted": "BEG RANES",
+    "recovered": false
+  },
+  {
+    "id": 19095,
+    "px": 14,
+    "term": "正文",
+    "original": "扫描件显示就绪，正文和片段却为空",
+    "first": "eng",
+    "extracted": "扫 摘 件 显示 就 绪 ， 正 文 和 片段 却 为 空",
+    "recovered": true
+  },
+  {
+    "id": 20377,
+    "px": 14,
+    "term": "源码",
+    "original": "希望支持两种源码格式",
+    "first": "eng",
+    "extracted": "硕 望 支持 两 种 源码 格式",
+    "recovered": true
+  },
+  {
+    "id": 20907,
+    "px": 14,
+    "term": "超时",
+    "original": "纯图片文档处理可能超时",
+    "first": "eng",
+    "extracted": "纯 图 片 文档 处 理 可 能 超时",
+    "recovered": true
+  },
+  {
+    "id": 22318,
+    "px": 14,
+    "term": "大文件",
+    "original": "大文件处理慢且无法关闭识别",
+    "first": "eng",
+    "extracted": "大 文件 处 理 慢 目 无 法 关闭 识别",
+    "recovered": true
+  },
+  {
+    "id": 22383,
+    "px": 14,
+    "term": "进程",
+    "original": "文字识别进程退出",
+    "first": "eng",
+    "extracted": "文字 识别 进程 退出",
+    "recovered": true
+  },
+  {
+    "id": 22396,
+    "px": 14,
+    "term": "失败",
+    "original": "文档处理失败却看不到原因",
+    "first": "eng",
+    "extracted": "文档 处 理 失 败 却 看 不 到 原因",
+    "recovered": true
+  },
+  {
+    "id": 22688,
+    "px": 14,
+    "term": "切块",
+    "original": "大文本切块的进度及错误反馈",
+    "first": "eng",
+    "extracted": "大 文本 切 块 的 进度 及 错误 反馈",
+    "recovered": true
+  },
+  {
+    "id": 22761,
+    "px": 14,
+    "term": "排队",
+    "original": "希望了解远程文档处理排队情况",
+    "first": "eng",
+    "extracted": "希望 了 解 远程 文档 处 理 排队 情况",
+    "recovered": true
+  },
+  {
+    "id": 23168,
+    "px": 14,
+    "term": "页数",
+    "original": "长文档超过单次解析页数限制",
+    "first": "eng",
+    "extracted": "长 文档 超过 单 次 解析 页 数 限 制",
+    "recovered": true
+  },
+  {
+    "id": 24031,
+    "px": 14,
+    "term": "引擎",
+    "original": "服务升级后文档处理引擎消失",
+    "first": "eng",
+    "extracted": "服务 升级 后 文档 处 理 引擎 消失",
+    "recovered": true
+  },
+  {
+    "id": 24142,
+    "px": 14,
+    "term": "加密",
+    "original": "未加密的论文被误判为加密",
+    "first": "eng",
+    "extracted": "未 加 客 的 论文 被 误 判 为 加 客",
+    "recovered": false
+  },
+  {
+    "id": 24551,
+    "px": 14,
+    "term": "扫描",
+    "original": "扫描文档报无可索引文字",
+    "first": "eng",
+    "extracted": "扫 摘 文档 报 无 可 索引 文字",
+    "recovered": false
+  },
+  {
+    "id": 16897,
+    "px": 28,
+    "term": "识别",
+    "original": "文字识别服务返回失败",
+    "first": "eng",
+    "extracted": "文字 识别 服务 返回 失败",
+    "recovered": true
+  },
+  {
+    "id": 17919,
+    "px": 28,
+    "term": "解析",
+    "original": "远端解析服务拒绝 PDF 和文档请求",
+    "first": "eng",
+    "extracted": "远 端 解析 服务 拒绝 PDF 和 文档 请 求",
+    "recovered": true
+  },
+  {
+    "id": 18442,
+    "px": 28,
+    "term": "图片",
+    "original": "希望支持图片及更多文档格式",
+    "first": "eng",
+    "extracted": "希望 支持 图 片 及 更 多 文档 格式",
+    "recovered": true
+  },
+  {
+    "id": 18983,
+    "px": 28,
+    "term": "处理",
+    "original": "希望逐文件设置处理流程",
+    "first": "eng",
+    "extracted": "希望 逐 文件 设置 处 理 流程",
+    "recovered": true
+  },
+  {
+    "id": 18985,
+    "px": 28,
+    "term": "导入",
+    "original": "希望导入前检查格式与解析能力",
+    "first": "eng",
+    "extracted": "希望 导入 前 检查 格式 与 解析 能 力",
+    "recovered": true
+  },
+  {
+    "id": 18986,
+    "px": 28,
+    "term": "知识",
+    "original": "希望统一本地知识处理方式",
+    "first": "eng",
+    "extracted": "希望 统一 本 地 知识 处 理 方式",
+    "recovered": true
+  },
+  {
+    "id": 19095,
+    "px": 28,
+    "term": "正文",
+    "original": "扫描件显示就绪，正文和片段却为空",
+    "first": "eng",
+    "extracted": "扫描 件 显示 就 绪 ， 正 文 和 片段 却 为 空",
+    "recovered": true
+  },
+  {
+    "id": 20377,
+    "px": 28,
+    "term": "源码",
+    "original": "希望支持两种源码格式",
+    "first": "eng",
+    "extracted": "希望 支持 两 种 源码 格式",
+    "recovered": true
+  },
+  {
+    "id": 20907,
+    "px": 28,
+    "term": "超时",
+    "original": "纯图片文档处理可能超时",
+    "first": "eng",
+    "extracted": "纯 图 片 文档 处 理 可 能 超时",
+    "recovered": true
+  },
+  {
+    "id": 22318,
+    "px": 28,
+    "term": "大文件",
+    "original": "大文件处理慢且无法关闭识别",
+    "first": "eng",
+    "extracted": "大 文件 处 理 慢 目 无 法 关闭 识别",
+    "recovered": true
+  },
+  {
+    "id": 22383,
+    "px": 28,
+    "term": "进程",
+    "original": "文字识别进程退出",
+    "first": "eng",
+    "extracted": "文字 识别 进程 退出",
+    "recovered": true
+  },
+  {
+    "id": 22396,
+    "px": 28,
+    "term": "失败",
+    "original": "文档处理失败却看不到原因",
+    "first": "eng",
+    "extracted": "文档 处 理 失败 却 看 不 到 原因",
+    "recovered": true
+  },
+  {
+    "id": 22688,
+    "px": 28,
+    "term": "切块",
+    "original": "大文本切块的进度及错误反馈",
+    "first": "eng",
+    "extracted": "RARER ERR IR",
+    "recovered": false
+  },
+  {
+    "id": 22761,
+    "px": 28,
+    "term": "排队",
+    "original": "希望了解远程文档处理排队情况",
+    "first": "eng",
+    "extracted": "希望 了 解 远程 文档 处 理 排队 情况",
+    "recovered": true
+  },
+  {
+    "id": 23168,
+    "px": 28,
+    "term": "页数",
+    "original": "长文档超过单次解析页数限制",
+    "first": "eng",
+    "extracted": "长 文档 超过 单 次 解析 页 数 限制",
+    "recovered": true
+  },
+  {
+    "id": 24031,
+    "px": 28,
+    "term": "引擎",
+    "original": "服务升级后文档处理引擎消失",
+    "first": "eng",
+    "extracted": "RSS THRE SALLIE | BERLE",
+    "recovered": false
+  },
+  {
+    "id": 24142,
+    "px": 28,
+    "term": "加密",
+    "original": "未加密的论文被误判为加密",
+    "first": "eng",
+    "extracted": "未 加 密 的 论文 被 误 判 为 加 密",
+    "recovered": true
+  },
+  {
+    "id": 24551,
+    "px": 28,
+    "term": "扫描",
+    "original": "扫描文档报无可索引文字",
+    "first": "eng",
+    "extracted": "扫描 文档 报 无 可 索引 文字",
+    "recovered": true
+  },
+  {
+    "id": 16897,
+    "px": 14,
+    "term": "识别",
+    "original": "文字识别服务返回失败",
+    "first": "chi_sim",
+    "extracted": "文字 识别 服务 返回 失败",
+    "recovered": true
+  },
+  {
+    "id": 17919,
+    "px": 14,
+    "term": "解析",
+    "original": "远端解析服务拒绝 PDF 和文档请求",
+    "first": "chi_sim",
+    "extracted": "远 端 解析 服务 拒绝 PDF 和 文档 请 求",
+    "recovered": true
+  },
+  {
+    "id": 18442,
+    "px": 14,
+    "term": "图片",
+    "original": "希望支持图片及更多文档格式",
+    "first": "chi_sim",
+    "extracted": "和 望 支持 图 片 及 更 多 文档 格式",
+    "recovered": true
+  },
+  {
+    "id": 18983,
+    "px": 14,
+    "term": "处理",
+    "original": "希望逐文件设置处理流程",
+    "first": "chi_sim",
+    "extracted": "硕 望 逐 文件 设置 处 理 流程",
+    "recovered": true
+  },
+  {
+    "id": 18985,
+    "px": 14,
+    "term": "导入",
+    "original": "希望导入前检查格式与解析能力",
+    "first": "chi_sim",
+    "extracted": "硕 望 导入 前 检查 格式 与 解析 能 力",
+    "recovered": true
+  },
+  {
+    "id": 18986,
+    "px": 14,
+    "term": "知识",
+    "original": "希望统一本地知识处理方式",
+    "first": "chi_sim",
+    "extracted": "硕 望 统一 本 地 知识 处 理 方式",
+    "recovered": true
+  },
+  {
+    "id": 19095,
+    "px": 14,
+    "term": "正文",
+    "original": "扫描件显示就绪，正文和片段却为空",
+    "first": "chi_sim",
+    "extracted": "扫 摘 件 显示 就 绪 ， 正 文 和 片段 却 为 空",
+    "recovered": true
+  },
+  {
+    "id": 20377,
+    "px": 14,
+    "term": "源码",
+    "original": "希望支持两种源码格式",
+    "first": "chi_sim",
+    "extracted": "硕 望 支持 两 种 源码 格式",
+    "recovered": true
+  },
+  {
+    "id": 20907,
+    "px": 14,
+    "term": "超时",
+    "original": "纯图片文档处理可能超时",
+    "first": "chi_sim",
+    "extracted": "纯 图 片 文档 处 理 可 能 超时",
+    "recovered": true
+  },
+  {
+    "id": 22318,
+    "px": 14,
+    "term": "大文件",
+    "original": "大文件处理慢且无法关闭识别",
+    "first": "chi_sim",
+    "extracted": "大 文件 处 理 慢 目 无 法 关闭 识别",
+    "recovered": true
+  },
+  {
+    "id": 22383,
+    "px": 14,
+    "term": "进程",
+    "original": "文字识别进程退出",
+    "first": "chi_sim",
+    "extracted": "文字 识别 进程 退出",
+    "recovered": true
+  },
+  {
+    "id": 22396,
+    "px": 14,
+    "term": "失败",
+    "original": "文档处理失败却看不到原因",
+    "first": "chi_sim",
+    "extracted": "文档 处 理 失 败 却 看 不 到 原因",
+    "recovered": true
+  },
+  {
+    "id": 22688,
+    "px": 14,
+    "term": "切块",
+    "original": "大文本切块的进度及错误反馈",
+    "first": "chi_sim",
+    "extracted": "大 文本 切 块 的 进度 及 错误 反馈",
+    "recovered": true
+  },
+  {
+    "id": 22761,
+    "px": 14,
+    "term": "排队",
+    "original": "希望了解远程文档处理排队情况",
+    "first": "chi_sim",
+    "extracted": "希望 了 解 远程 文档 处 理 排队 情况",
+    "recovered": true
+  },
+  {
+    "id": 23168,
+    "px": 14,
+    "term": "页数",
+    "original": "长文档超过单次解析页数限制",
+    "first": "chi_sim",
+    "extracted": "长 文档 超过 单 次 解析 页 数 限 制",
+    "recovered": true
+  },
+  {
+    "id": 24031,
+    "px": 14,
+    "term": "引擎",
+    "original": "服务升级后文档处理引擎消失",
+    "first": "chi_sim",
+    "extracted": "服务 升级 后 文档 处 理 引擎 消失",
+    "recovered": true
+  },
+  {
+    "id": 24142,
+    "px": 14,
+    "term": "加密",
+    "original": "未加密的论文被误判为加密",
+    "first": "chi_sim",
+    "extracted": "未 加 客 的 论文 被 误 判 为 加 客",
+    "recovered": false
+  },
+  {
+    "id": 24551,
+    "px": 14,
+    "term": "扫描",
+    "original": "扫描文档报无可索引文字",
+    "first": "chi_sim",
+    "extracted": "扫 摘 文档 报 无 可 索引 文字",
+    "recovered": false
+  },
+  {
+    "id": 16897,
+    "px": 28,
+    "term": "识别",
+    "original": "文字识别服务返回失败",
+    "first": "chi_sim",
+    "extracted": "文字 识别 服务 返回 失败",
+    "recovered": true
+  },
+  {
+    "id": 17919,
+    "px": 28,
+    "term": "解析",
+    "original": "远端解析服务拒绝 PDF 和文档请求",
+    "first": "chi_sim",
+    "extracted": "远 端 解析 服务 拒绝 PDF 和 文档 请 求",
+    "recovered": true
+  },
+  {
+    "id": 18442,
+    "px": 28,
+    "term": "图片",
+    "original": "希望支持图片及更多文档格式",
+    "first": "chi_sim",
+    "extracted": "希望 支持 图 片 及 更 多 文档 格式",
+    "recovered": true
+  },
+  {
+    "id": 18983,
+    "px": 28,
+    "term": "处理",
+    "original": "希望逐文件设置处理流程",
+    "first": "chi_sim",
+    "extracted": "希望 逐 文件 设置 处 理 流程",
+    "recovered": true
+  },
+  {
+    "id": 18985,
+    "px": 28,
+    "term": "导入",
+    "original": "希望导入前检查格式与解析能力",
+    "first": "chi_sim",
+    "extracted": "希望 导入 前 检查 格式 与 解析 能 力",
+    "recovered": true
+  },
+  {
+    "id": 18986,
+    "px": 28,
+    "term": "知识",
+    "original": "希望统一本地知识处理方式",
+    "first": "chi_sim",
+    "extracted": "希望 统一 本 地 知识 处 理 方式",
+    "recovered": true
+  },
+  {
+    "id": 19095,
+    "px": 28,
+    "term": "正文",
+    "original": "扫描件显示就绪，正文和片段却为空",
+    "first": "chi_sim",
+    "extracted": "扫描 件 显示 就 绪 ， 正 文 和 片段 却 为 空",
+    "recovered": true
+  },
+  {
+    "id": 20377,
+    "px": 28,
+    "term": "源码",
+    "original": "希望支持两种源码格式",
+    "first": "chi_sim",
+    "extracted": "希望 支持 两 种 源码 格式",
+    "recovered": true
+  },
+  {
+    "id": 20907,
+    "px": 28,
+    "term": "超时",
+    "original": "纯图片文档处理可能超时",
+    "first": "chi_sim",
+    "extracted": "纯 图 片 文档 处 理 可 能 超时",
+    "recovered": true
+  },
+  {
+    "id": 22318,
+    "px": 28,
+    "term": "大文件",
+    "original": "大文件处理慢且无法关闭识别",
+    "first": "chi_sim",
+    "extracted": "大 文件 处 理 慢 目 无 法 关闭 识别",
+    "recovered": true
+  },
+  {
+    "id": 22383,
+    "px": 28,
+    "term": "进程",
+    "original": "文字识别进程退出",
+    "first": "chi_sim",
+    "extracted": "文字 识别 进程 退出",
+    "recovered": true
+  },
+  {
+    "id": 22396,
+    "px": 28,
+    "term": "失败",
+    "original": "文档处理失败却看不到原因",
+    "first": "chi_sim",
+    "extracted": "文档 处 理 失败 却 看 不 到 原因",
+    "recovered": true
+  },
+  {
+    "id": 22688,
+    "px": 28,
+    "term": "切块",
+    "original": "大文本切块的进度及错误反馈",
+    "first": "chi_sim",
+    "extracted": "大 文本 切 块 的 进度 及 错误 反馈",
+    "recovered": true
+  },
+  {
+    "id": 22761,
+    "px": 28,
+    "term": "排队",
+    "original": "希望了解远程文档处理排队情况",
+    "first": "chi_sim",
+    "extracted": "希望 了 解 远程 文档 处 理 排队 情况",
+    "recovered": true
+  },
+  {
+    "id": 23168,
+    "px": 28,
+    "term": "页数",
+    "original": "长文档超过单次解析页数限制",
+    "first": "chi_sim",
+    "extracted": "长 文档 超过 单 次 解析 页 数 限制",
+    "recovered": true
+  },
+  {
+    "id": 24031,
+    "px": 28,
+    "term": "引擎",
+    "original": "服务升级后文档处理引擎消失",
+    "first": "chi_sim",
+    "extracted": "服务 升级 后 文档 处 理 引 丈 消 失",
+    "recovered": false
+  },
+  {
+    "id": 24142,
+    "px": 28,
+    "term": "加密",
+    "original": "未加密的论文被误判为加密",
+    "first": "chi_sim",
+    "extracted": "未 加 密 的 论文 被 误 判 为 加 密",
+    "recovered": true
+  },
+  {
+    "id": 24551,
+    "px": 28,
+    "term": "扫描",
+    "original": "扫描文档报无可索引文字",
+    "first": "chi_sim",
+    "extracted": "扫描 文档 报 无 可 索引 文字",
+    "recovered": true
+  }
+]

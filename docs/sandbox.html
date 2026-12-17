@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10191b">
+  <title>Support Relay · Service workspace</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Support Relay</a>
+      <div class="top-actions">
+        <span class="environment" id="environment">Synthetic workspace</span>
+        <a href="https://github.com/AAAdam-983/support-relay" class="source">Source code ↗</a>
+      </div>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="context">Service operations</p>
+        <h1 id="title">Support queue</h1>
+        <p class="lede">Route tickets, check policy evidence, and review a draft before responding.</p>
+      </div>
+      <span class="policy-label" id="policy-label"></span>
+    </section>
+    <section class="metrics" id="metrics" aria-label="Queue metrics"></section>
+    <div class="layout" id="workspace" aria-busy="true">
+      <section class="panel queue" aria-labelledby="queue-title">
+        <div class="panel-heading"><h2 id="queue-title">Tickets</h2><span id="visible-count"></span></div>
+        <div class="filters" id="filters" aria-label="Filter tickets"></div>
+        <ul class="ticket-list" id="tickets"></ul>
+      </section>
+      <section class="panel case" id="case" aria-label="Selected ticket" tabindex="-1">
+        <p class="empty">Loading the synthetic queue…</p>
+      </section>
+    </div>
+    <p class="foot" id="announce" aria-live="polite"></p>
+  </main>
+</body>
+</html>
